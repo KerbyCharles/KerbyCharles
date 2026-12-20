@@ -3,12 +3,9 @@
 
 <h3 align="center">Estudante de Análise e Desenvolvimento de Sistemas</h3>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Kerby+Charles;Estudante+de+ADS;Python+%7C+Web+%7C+SQL" alt="Typing SVG">
-</p>
 
 ---
-## 🎓 Formação e Cursos
+## Formação e Cursos
 
 - **Análise e Desenvolvimento de Sistemas (ADS)** — 4º semestre
 - **Desenvolvimento Front-end** — SENAI (160h)
@@ -18,7 +15,7 @@
 - **Programação Orientada a Objetos** — Fundação Bradesco (16h)
 
 ---
-## 🛠️ Tecnologias e Ferramentas
+## Tecnologias e Ferramentas
 
 ### Linguagens e Desenvolvimento
 <p align="left">
@@ -50,12 +47,13 @@ Sistema de Acompanhamento Corporal.
 Ferramenta de automação desenvolvida em Python para organizar arquivos automaticamente por tipo, utilizando manipulação do sistema de arquivos e geração de relatório em CSV.
 [Ver projeto ](https://github.com/KerbyCharles/python-file-management-tool)
 
+---
 ### cep-finder-web — HTML + CSS + JavaScript + API
 
 Aplicação web para consulta de CEP utilizando HTML, CSS, JavaScript e a API ViaCEP.
 [Ver projeto ](https://kerbycharles.github.io/cep-finder--web/)
 
-
+---
 ### blog-html-css — fundamentos de Front-end
 
 Projeto inicial desenvolvido para praticar os fundamentos de HTML e CSS.
