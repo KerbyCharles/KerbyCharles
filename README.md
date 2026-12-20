@@ -1,45 +1,50 @@
-<h1 align="center">👋 Olá, seja bem-vindo ao meu perfil!</h1>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Kerby+Charles;Estudante+de+ADS;Python+%7C+Web+%7C+SQL" alt="Typing SVG">
+
+<h1 align="center">👋 Olá, eu sou Kerby Charles!</h1>
+
+<h3 align="center">Estudante de Análise e Desenvolvimento de Sistemas</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Kerby+Charles;Estudante+de+ADS;Python+%7C+Web+%7C+SQL" alt="Typing SVG">
+</p>
 
 ---
+## 🎓 Formação e Cursos
 
-## 🧑‍💻 Sobre mim
+- **Análise e Desenvolvimento de Sistemas (ADS)** — 4º semestre
+- **Desenvolvimento Front-end** — SENAI (160h)
+- **Operador de Microcomputador** — SENAI (160h)
+- **Lógica de Programação** — SENAI (14h)
+- **Excel** — Fundação Bradesco (16h)
+- **Programação Orientada a Objetos** — Fundação Bradesco (16h)
 
-Sou estudante de Análise e Desenvolvimento de Sistemas e tenho interesse em desenvolvimento de software, programação e análise de dados.
+---
+## 🛠️ Tecnologias e Ferramentas
 
-Atualmente, estou desenvolvendo meus conhecimentos em Python, desenvolvimento web, SQL e Git/GitHub, buscando transformar o aprendizado em projetos práticos.
-     
-```python
-meu_perfil = {
-    "nome": "Kerby Charles",
-     "formação": {
-           "curso": "Análise e Desenvolvimento de Sistemas",
-           "semestre": "4º semestre",
-           "cursos_extra": [
-               "Front-end no SENAI",
-               "Operador de Microcomputador"
-           ]
-     },
-    "tecnologias": {
-        "linguagens": [
-            "Python",
-            "HTML",
-            "CSS",
-            "JavaScript",
-            "SQL"
-         ],
-         "ferramentas": [
-             "Miro",
-             "Figma",
-             "Excel"
-         ]
-     },
-     "objetivo": "Continuar evoluindo na área de tecnologia, adquirindo experiência prática e desenvolvendo projetos que contribuam para minha formação profissional.",
-     "Curiosidade": "vontade de aprender e persistência fazem parte da minha jornada."
-}
-```
+### Linguagens e Desenvolvimento
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,nodejs" />
+</p>
+
+### Banco de Dados e Ferramentas
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
+</p>
+
+---
 ## Projetos
 
+### BodyTrack — Node.js + Express + MySQL
+
+Sistema de Acompanhamento Corporal.
+
+- Cadastro e autenticação de usuários.
+- Registro e acompanhamento de peso.
+- Integração com banco de dados MySQL.
+- API REST desenvolvida com Node.js e Express.
+
+**Tecnologias:** Node.js, Express, MySQL, JavaScript, HTML e CSS.
+
+---
 ### Python File Management Tool — Python + automação
 
 Ferramenta de automação desenvolvida em Python para organizar arquivos automaticamente por tipo, utilizando manipulação do sistema de arquivos e geração de relatório em CSV.
