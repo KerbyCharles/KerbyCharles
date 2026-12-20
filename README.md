@@ -7,6 +7,7 @@
 
 **Análise e Desenvolvimento de Sistemas**
   - 4º semestre
+  - Status: Em andamento
 
 ## Cursos Complementares
 
