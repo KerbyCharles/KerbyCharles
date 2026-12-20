@@ -29,7 +29,6 @@
 
 ---
 ## Projetos
----
 
 ### BodyTrack — Node.js + Express + MySQL
 
