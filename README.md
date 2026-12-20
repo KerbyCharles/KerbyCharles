@@ -41,13 +41,13 @@ Sistema de Acompanhamento Corporal.
 
 **Tecnologias:** Node.js, Express, MySQL, JavaScript, HTML e CSS.
 
-
+---
 ### cep-finder-web — HTML + CSS + JavaScript + API
 
 Aplicação web para consulta de CEP utilizando HTML, CSS, JavaScript e a API ViaCEP.
 [Ver projeto ](https://kerbycharles.github.io/cep-finder--web/)
 
-
+---
 ### blog-html-css — fundamentos de Front-end
 
 Projeto inicial desenvolvido para praticar os fundamentos de HTML e CSS.
