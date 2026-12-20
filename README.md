@@ -42,12 +42,6 @@ Sistema de Acompanhamento Corporal.
 **Tecnologias:** Node.js, Express, MySQL, JavaScript, HTML e CSS.
 
 ---
-### Python File Management Tool — Python + automação
-
-Ferramenta de automação desenvolvida em Python para organizar arquivos automaticamente por tipo, utilizando manipulação do sistema de arquivos e geração de relatório em CSV.
-[Ver projeto ](https://github.com/KerbyCharles/python-file-management-tool)
-
----
 ### cep-finder-web — HTML + CSS + JavaScript + API
 
 Aplicação web para consulta de CEP utilizando HTML, CSS, JavaScript e a API ViaCEP.
