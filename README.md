@@ -2,50 +2,73 @@
   <img src="banner.png" width="100%" alt="Banner de apresentação Kerby Charles">
 </p>
 ---
-## Formação e Cursos
+## Formação Acadêmica
 
-- **Análise e Desenvolvimento de Sistemas (ADS)** — 4º semestre
-- **Desenvolvimento Front-end** — SENAI (160h)
-- **Operador de Microcomputador** — SENAI (160h)
-- **Lógica de Programação** — SENAI (14h)
-- **Excel** — Fundação Bradesco (16h)
-- **Programação Orientada a Objetos** — Fundação Bradesco (16h)
+- **Análise e Desenvolvimento de Sistemas**
+  - 4º semestre
 
----
+## Cursos Complementares
+
+- Desenvolvimento Front-end — SENAI (160h)
+- Operador de Microcomputador — SENAI (160h)
+- Lógica de Programação — SENAI (14h)
+- Excel — Fundação Bradesco (16h)
+- Programação Orientada a Objetos — Fundação Bradesco (16h)
+
 ## Tecnologias e Ferramentas
 
-### Linguagens e Desenvolvimento
+### Linguagens de Programação
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,nodejs" />
+  <img src="https://skillicons.dev/icons?i=python,js" />
 </p>
 
-### Banco de Dados e Ferramentas
+### Desenvolvimento Web
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,nodejs" />
+</p>
+
+### Banco de Dados
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql" />
+</p>
+
+### Ferramentas
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
 ---
 ## Projetos
 
-### BodyTrack — Node.js + Express + MySQL
+### BodyTrack — Sistema de Acompanhamento Corporal.
 
-Sistema de Acompanhamento Corporal.
-
+**Funcionalidades:**
 - Cadastro e autenticação de usuários.
 - Registro e acompanhamento de peso.
+- Consulta ao histórico de pesagens.
 - Integração com banco de dados MySQL.
-- API REST desenvolvida com Node.js e Express.
-
+- 
 **Tecnologias:** Node.js, Express, MySQL, JavaScript, HTML e CSS.
 
----
-### cep-finder-web — HTML + CSS + JavaScript + API
-
-Aplicação web para consulta de CEP utilizando HTML, CSS, JavaScript e a API ViaCEP.
-[Ver projeto ](https://kerbycharles.github.io/cep-finder--web/)
+[Acessar repositório](LINK_DO_REPOSITORIO)
 
 ---
-### blog-html-css — fundamentos de Front-end
+### cep-finder-web — Consulta de CEP
 
-Projeto inicial desenvolvido para praticar os fundamentos de HTML e CSS.
-[Ver projeto ](https://kerbycharles.github.io/blog-html-css/)
+**Funcionalidades:**
+- Consulta de endereços por CEP.
+- Consumo de API REST.
+- Exibição dos dados retornados pela API.
+
+**Tecnologias:** HTML, CSS e JavaScript
+
+[Acessar aplicação ](https://kerbycharles.github.io/cep-finder--web/)
+
+---
+### blog-html-css — Fundamentos de Front-end
+
+Projeto desenvolvido para praticar a estruturação de páginas web e estilização utilizando HTML e CSS.
+
+**Tecnologias:** HTML5 e CSS3.
+
+[Acessar projeto ](https://kerbycharles.github.io/blog-html-css/)
