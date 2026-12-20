@@ -1,10 +1,11 @@
 <p align="center">
   <img src="banner.png" width="100%" alt="Banner de apresentação Kerby Charles">
 </p>
----
+
+
 ## Formação Acadêmica
 
-- **Análise e Desenvolvimento de Sistemas**
+**Análise e Desenvolvimento de Sistemas**
   - 4º semestre
 
 ## Cursos Complementares
@@ -37,7 +38,7 @@
   <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
----
+
 ## Projetos
 
 ### BodyTrack — Sistema de Acompanhamento Corporal.
