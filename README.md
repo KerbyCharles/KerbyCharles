@@ -1,9 +1,6 @@
-
-<h1 align="center">👋 Olá, eu sou Kerby Charles!</h1>
-
-<h3 align="center">Estudante de Análise e Desenvolvimento de Sistemas</h3>
-
-
+<p align="center">
+  <img src="banner.png" width="100%" alt="Banner de apresentação Kerby Charles">
+</p>
 ---
 ## Formação e Cursos
 
