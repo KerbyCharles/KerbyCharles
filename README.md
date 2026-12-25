@@ -42,6 +42,29 @@
 
 ## Projetos
 
+### go-dev-docs — Documentação Técnica
+
+Projeto dedicado à criação e organização de documentações técnicas sobre linguagens, tecnologias e ferramentas utilizadas no desenvolvimento de software.
+
+**Conteúdo abordado:**
+
+- Introdução à linguagem XML.
+
+- Estrutura e sintaxe de documentos XML.
+
+- Elementos, atributos e declarações.
+
+- Regras de boa formação e validação.
+
+- Exemplos práticos.
+
+**Tecnologias:** Zensical, Markdown e XML.
+
+[Acessar documentação](https://kerbycharles.github.io/go-dev-docs/)
+
+[Acessar repositório](https://github.com/KerbyCharles/go-dev-docs/tree/main)
+
+---
 ### BodyTrack — Sistema de Acompanhamento Corporal.
 
 **Funcionalidades:**
