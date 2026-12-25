@@ -85,7 +85,7 @@ Projeto dedicado à criação e organização de documentações técnicas sobre
 - 
 **Tecnologias:** Node.js, Express, MySQL, JavaScript, HTML e CSS.
 
-[Acessar repositório](LINK_DO_REPOSITORIO)
+[Acessar repositório](https://github.com/KerbyCharles/BodyTrack)
 
 ---
 ### cep-finder-web — Consulta de CEP
